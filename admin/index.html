@@ -163,18 +163,26 @@
     </header>
     <main class="shell">
         <h1>Studio Admin</h1>
+        <div class="machine-status" id="machine-status" role="status" aria-atomic="true" hidden>
+            <span>Render machine</span>
+            <span class="status-value" id="status-value">Checking…</span>
+        </div>
         <div class="tools">
             <section class="tool" aria-labelledby="ads-title">
                 <h2 id="ads-title">Ad generation</h2>
                 <p>Create video ads with WanGP on the studio render machine.</p>
-                <div class="machine-status" id="machine-status" role="status" aria-atomic="true" hidden>
-                    <span>Render machine</span>
-                    <span class="status-value" id="status-value">Checking…</span>
-                </div>
                 <a class="action" href="https://tappy-ads.tail80e524.ts.net/" aria-describedby="ads-access">
                     Create Ads <span aria-hidden="true">↗</span>
                 </a>
                 <p class="access-note" id="ads-access">Sign in with your Battle Minis admin account and authenticator.</p>
+            </section>
+            <section class="tool" aria-labelledby="images-title">
+                <h2 id="images-title">Image generation</h2>
+                <p>Create game art, icons, and marketing images with Qwen-Image, Flux, and DreamShaper on the studio render machine.</p>
+                <a class="action" href="https://tappy-ads.tail80e524.ts.net/images/" aria-describedby="images-access">
+                    Create Images <span aria-hidden="true">↗</span>
+                </a>
+                <p class="access-note" id="images-access">Uses the same Battle Minis admin sign-in as Create Ads.</p>
             </section>
         </div>
     </main>
