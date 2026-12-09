@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Battle Minis - Draft your army. Watch your minis go to war.</title>
+    <meta name="description" content="Battle Minis is a military auto battler. Draft infantry, tanks, drones and mechs, build a squad that works together, and win quick tactical battles. Free on iPhone and Android.">
+    <meta name="apple-itunes-app" content="app-id=6804802416">
+    <link rel="canonical" href="https://tappygames.com/battleminis/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Battle Minis - Small squads. Big battles.">
+    <meta property="og:description" content="A military auto battler. Draft your army, outthink your opponent, and watch your minis go to war. Free on iPhone and Android.">
+    <meta property="og:url" content="https://tappygames.com/battleminis/">
+    <meta property="og:image" content="https://tappygames.com/battleminis/shot-battle.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/battleminis/icon.jpg">
+    <link rel="apple-touch-icon" href="/battleminis/icon.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --night: #1d1038;
+            --purple: #4a2a8f;
+            --violet: #6b45c4;
+            --yellow: #ffd84a;
+            --white: #ffffff;
+            --soft: #d9cff5;
+            --outline: #1a0f33;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            background: var(--night);
+            color: var(--white);
+            font-family: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+            font-weight: 600;
+            line-height: 1.5;
+            overflow-x: hidden;
+        }
+
+        a { color: inherit; }
+
+        .wrap { margin: 0 auto; max-width: 1080px; padding: 0 24px; }
+
+        .hero {
+            background: linear-gradient(180deg, var(--violet) 0%, var(--purple) 55%, var(--night) 100%);
+            padding: 28px 0 56px;
+        }
+
+        .brand {
+            align-items: center;
+            display: flex;
+            font-size: 15px;
+            font-weight: 900;
+            gap: 10px;
+            letter-spacing: 0.12em;
+            text-decoration: none;
+            text-transform: uppercase;
+        }
+
+        .brand img { border-radius: 9px; height: 36px; width: 36px; }
+
+        .hero-grid {
+            align-items: center;
+            display: grid;
+            gap: 40px;
+            grid-template-columns: 1.1fr 0.9fr;
+            margin-top: 40px;
+        }
+
+        h1 {
+            font-size: clamp(44px, 8vw, 84px);
+            font-weight: 900;
+            letter-spacing: -0.01em;
+            line-height: 0.98;
+            text-shadow: 0 4px 0 var(--outline);
+            text-transform: uppercase;
+            text-wrap: balance;
+        }
+
+        h1 span { color: var(--yellow); display: block; }
+
+        .lede {
+            color: var(--soft);
+            font-size: clamp(18px, 2.4vw, 22px);
+            font-weight: 700;
+            margin-top: 20px;
+            max-width: 30em;
+        }
+
+        .cta-row {
+            align-items: center;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 14px 20px;
+            margin-top: 30px;
+        }
+
+        .badge { border-radius: 10px; display: inline-block; line-height: 0; transition: transform 0.08s ease; }
+        .badge img { display: block; height: 56px; width: auto; }
+        .badge:hover { transform: translateY(-2px); }
+        .badge:focus-visible { outline: 3px solid var(--yellow); outline-offset: 4px; }
+
+        .hero-shot { justify-self: center; max-width: 340px; width: 100%; }
+
+        .hero-shot img, .shots img {
+            border-radius: 22px;
+            box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+            display: block;
+            height: auto;
+            width: 100%;
+        }
+
+        section { padding: 56px 0; }
+
+        h2 {
+            font-size: clamp(28px, 4.5vw, 40px);
+            font-weight: 900;
+            line-height: 1.1;
+            text-transform: uppercase;
+            text-wrap: balance;
+        }
+
+        .steps {
+            display: grid;
+            gap: 20px;
+            grid-template-columns: repeat(3, 1fr);
+            list-style: none;
+            margin-top: 28px;
+        }
+
+        .steps li {
+            background: rgba(255, 255, 255, 0.07);
+            border: 2px solid rgba(255, 255, 255, 0.12);
+            border-radius: 20px;
+            padding: 22px;
+        }
+
+        .steps b {
+            color: var(--yellow);
+            display: block;
+            font-size: 22px;
+            font-weight: 900;
+            margin-bottom: 6px;
+            text-transform: uppercase;
+        }
+
+        .steps p { color: var(--soft); }
+
+        .shots {
+            display: grid;
+            gap: 20px;
+            grid-template-columns: repeat(3, 1fr);
+            margin-top: 28px;
+        }
+
+        .closing { text-align: center; }
+        .closing .cta-row { justify-content: center; }
+
+        footer {
+            border-top: 2px solid rgba(255, 255, 255, 0.1);
+            color: var(--soft);
+            font-size: 14px;
+            padding: 28px 0 40px;
+        }
+
+        footer .wrap {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 24px;
+            justify-content: space-between;
+        }
+
+        footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+
+        @media (max-width: 760px) {
+            .hero-grid { grid-template-columns: 1fr; margin-top: 28px; }
+            .hero-shot { max-width: 300px; }
+            .cta-row { gap: 12px; }
+            .badge img { height: 44px; }
+            .steps { grid-template-columns: 1fr; }
+            .shots {
+                grid-auto-columns: 62%;
+                grid-auto-flow: column;
+                grid-template-columns: none;
+                margin-right: -24px;
+                overflow-x: auto;
+                padding: 0 24px 16px 0;
+                scroll-snap-type: x mandatory;
+            }
+            .shots img { scroll-snap-align: start; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .badge { transition: none; }
+        }
+    </style>
+</head>
+<body>
+    <header class="hero">
+        <div class="wrap">
+            <a class="brand" href="/battleminis/">
+                <img src="icon.jpg" alt="" width="36" height="36">
+                Battle Minis
+            </a>
+            <div class="hero-grid">
+                <div>
+                    <h1>Small squads. <span>Big battles.</span></h1>
+                    <p class="lede">Draft your army, outthink your opponent, and watch your minis go to war. A military auto battler built for quick matches.</p>
+                    <div class="cta-row">
+                        <a class="badge" href="https://apps.apple.com/us/app/battle-minis/id6804802416">
+                            <img src="badge-app-store.svg" alt="Download on the App Store" width="168" height="56">
+                        </a>
+                        <a class="badge" href="https://play.google.com/store/apps/details?id=com.tappygames.battleminis">
+                            <img src="badge-google-play.png" alt="Get it on Google Play" width="188" height="56">
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-shot">
+                    <img src="shot-battle.jpg" alt="Two armies of minis clash across a river with two bridges." width="598" height="1300">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <div class="wrap">
+                <h2>How a match works</h2>
+                <ol class="steps">
+                    <li>
+                        <b>1. Draft</b>
+                        <p>Pick four units for your loadout, then draft troops and upgrades between rounds.</p>
+                    </li>
+                    <li>
+                        <b>2. Build</b>
+                        <p>Mix frontline defenders, ranged attackers and support. Adapt as the fight changes.</p>
+                    </li>
+                    <li>
+                        <b>3. Battle</b>
+                        <p>Your minis do the fighting. You time your tactics to turn the tide.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap">
+                <h2>Infantry, tanks, drones and mechs</h2>
+                <div class="shots">
+                    <img src="shot-draft.jpg" alt="The draft screen, where you choose your next unit." width="598" height="1300" loading="lazy">
+                    <img src="shot-squad.jpg" alt="The squad screen, showing your collected units." width="598" height="1300" loading="lazy">
+                    <img src="shot-arenas.jpg" alt="The arenas, from Boot Camp to Sky Carrier." width="598" height="1300" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section class="closing">
+            <div class="wrap">
+                <h2>Build your army. Make every pick count.</h2>
+                <div class="cta-row">
+                    <a class="badge" href="https://apps.apple.com/us/app/battle-minis/id6804802416">
+                            <img src="badge-app-store.svg" alt="Download on the App Store" width="168" height="56">
+                        </a>
+                        <a class="badge" href="https://play.google.com/store/apps/details?id=com.tappygames.battleminis">
+                            <img src="badge-google-play.png" alt="Get it on Google Play" width="188" height="56">
+                        </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <span>&copy; 2026 Tappy Games LLC</span>
+            <nav>
+                <a href="/">Tappy Games</a>
+                <a href="mailto:support@tappygames.com">Support</a>
+                <a href="https://battle-minis-server.fly.dev/privacy">Privacy</a>
+            </nav>
+        </div>
+    </footer>
+</body>
+</html>
